@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#164d44">
+  <meta name="description" content="Nestwell is a quiet place to plan your household budget, track everyday spending, and save for what matters. Fully offline and private.">
+  <title>Nestwell — A little room for living</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23164d44'/%3E%3Cpath d='M14 31 32 16l18 15v19H36V37h-8v13H14Z' fill='%23e7efc2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="seed.js"></script>
+  <script defer src="state.js"></script>
+  <script defer src="charts.js"></script>
+  <script defer src="views.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to your budget</a>
+  <aside class="sidebar" aria-label="Household navigation">
+    <a class="brand" href="#dashboard"><span class="brand-mark" aria-hidden="true">⌂</span><span>nestwell<span class="brand-dot">.</span></span></a>
+    <div class="household"><span class="household-avatar">L</span><div><strong>The Lin household</strong><span>Our shared little world</span></div></div>
+    <span class="nav-eyebrow">YOUR MONEY</span>
+    <nav id="navigation" aria-label="Main sections"></nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-note"><span aria-hidden="true">✳</span><strong>Small steps. Fuller lives.</strong><p>A plan for today.<br>A little more for tomorrow.</p></div>
+      <div class="privacy"><span class="status-dot"></span>Offline. Private. Yours.</div>
+      <button id="reset-demo" class="text-button">Reset sample data</button>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="location"><span class="tiny-house" aria-hidden="true">⌂</span><span>My household</span><span class="slash">/</span><strong id="breadcrumb">Overview</strong></div>
+      <div class="topbar-controls">
+        <label class="currency-label"><span class="sr-only">Display currency</span><select id="currency"><option value="CNY">CNY · ¥</option><option value="USD">USD · $</option><option value="EUR">EUR · €</option></select></label>
+        <span class="local-pill"><span class="status-dot"></span>Saved on this device</span>
+        <span class="profile" aria-label="Lin household">JL</span>
+      </div>
+    </header>
+    <main id="content" tabindex="-1"></main>
+    <footer class="footer"><span>Nestwell · A little room for living.</span><span id="rate-note">Sample household · All amounts in CNY</span></footer>
+  </div>
+  <dialog id="editor" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
